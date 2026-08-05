@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Jane Thant about artwork and commissions.">
+    <title>Contact | Where Art Meets People</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+
+        <div class="website-name">
+            <a href="index.html">Where Art Meets People</a>
+            <p>Artist Portfolio &amp; Commissions</p>
+        </div>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="commission.html">Commissions</a></li>
+                <li><a class="current" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <p class="eyebrow">Let’s talk</p>
+            <h1>Contact Me</h1>
+
+            <p>
+                Send a message about a commission, artwork, or creative project.
+            </p>
+        </section>
+
+        <section class="section contact-layout">
+
+            <div class="contact-intro">
+
+                <p class="eyebrow">Get in touch</p>
+
+                <h2>I would love to hear your idea.</h2>
+
+                <p>
+                    Complete the form with a few details about your project.
+                    Please do not include private or payment information
+                    in your message.
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    <br>
+
+                    <a href="mailto:junesoah@gmail.com">
+                        junesoah@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+            <form class="contact-form" action="#" method="post">
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+
+                    <input type="text"
+                        id="name"
+                        name="name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+
+                    <input type="email"
+                        id="email"
+                        name="email"
+                        required>
+                </div>
+
+                <div class="form-group">
+
+                    <label for="subject">Subject</label>
+
+                    <select id="subject" name="subject">
+                        <option value="commission">Commission Request</option>
+                        <option value="artwork">Artwork Question</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="message">Message</label>
+
+                    <textarea id="message"
+                        name="message"
+                        rows="6"
+                        required></textarea>
+
+                </div>
+
+                <button class="button" type="submit">
+                    Send Message
+                </button>
+
+                <p class="form-note">
+                    This class-project form is for design demonstration only.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Jane Thant. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
